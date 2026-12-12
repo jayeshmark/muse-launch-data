@@ -1,0 +1,309 @@
+{
+  "source": "https://builtwithmuse.com",
+  "last_updated": "2026-12-11",
+  "total_markets": 49,
+  "countries": [
+    {
+      "country": "United States",
+      "launch_date": "2026-09-08",
+      "region": "North America",
+      "guide_url": null,
+      "note": "First launch market. No country guide on the site yet."
+    },
+    {
+      "country": "Canada",
+      "launch_date": "2026-09-18",
+      "region": "North America",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-canada.html"
+    },
+    {
+      "country": "Mexico",
+      "launch_date": "2026-11-05",
+      "region": "North America",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-mexico.html",
+      "note": "First launch in Latin America."
+    },
+    {
+      "country": "Japan",
+      "launch_date": "2026-10-23",
+      "region": "Asia Pacific",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-japan.html"
+    },
+    {
+      "country": "Singapore",
+      "launch_date": "2026-10-28",
+      "region": "Asia Pacific",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-singapore.html"
+    },
+    {
+      "country": "Australia",
+      "launch_date": "2026-11-17",
+      "region": "Asia Pacific",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-australia.html"
+    },
+    {
+      "country": "New Zealand",
+      "launch_date": "2026-12-09",
+      "region": "Asia Pacific",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-new-zealand.html"
+    },
+    {
+      "country": "South Korea",
+      "launch_date": "2026-12-09",
+      "region": "Asia Pacific",
+      "guide_url": "https://builtwithmuse.com/blog/muse-available-in-south-korea.html"
+    },
+    {
+      "country": "Taiwan",
+      "launch_date": "2026-12-09",
+      "region": "Asia Pacific",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-taiwan.html"
+    },
+    {
+      "country": "Hong Kong",
+      "launch_date": "2026-12-09",
+      "region": "Asia Pacific",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-hong-kong.html",
+      "note": "Special administrative region, not a sovereign country. Cantonese and English."
+    },
+    {
+      "country": "United Kingdom",
+      "launch_date": "2026-11-24",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-uk.html"
+    },
+    {
+      "country": "Brazil",
+      "launch_date": "2026-12-03",
+      "region": "South America",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-brazil.html",
+      "note": "Country guide still says not launched yet; the linked launch guide has the date."
+    },
+    {
+      "country": "Austria",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-eu.html",
+      "note": "Country guide still says not launched yet; the linked launch guide has the date."
+    },
+    {
+      "country": "Belgium",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-eu.html",
+      "note": "Country guide still says not launched yet; the linked launch guide has the date."
+    },
+    {
+      "country": "Bulgaria",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-eu.html"
+    },
+    {
+      "country": "Croatia",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-eu.html"
+    },
+    {
+      "country": "Cyprus",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-eu.html"
+    },
+    {
+      "country": "Czechia",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-czechia.html"
+    },
+    {
+      "country": "Denmark",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-denmark.html"
+    },
+    {
+      "country": "Estonia",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-eu.html"
+    },
+    {
+      "country": "Finland",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-finland.html"
+    },
+    {
+      "country": "France",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-france.html"
+    },
+    {
+      "country": "Germany",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-eu.html",
+      "note": "Country guide still says not launched yet; the linked launch guide has the date."
+    },
+    {
+      "country": "Greece",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-greece.html"
+    },
+    {
+      "country": "Hungary",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-hungary.html"
+    },
+    {
+      "country": "Ireland",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-ireland.html"
+    },
+    {
+      "country": "Italy",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-italy.html"
+    },
+    {
+      "country": "Latvia",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-eu.html"
+    },
+    {
+      "country": "Lithuania",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-eu.html"
+    },
+    {
+      "country": "Luxembourg",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-eu.html"
+    },
+    {
+      "country": "Malta",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-eu.html"
+    },
+    {
+      "country": "Netherlands",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-netherlands.html"
+    },
+    {
+      "country": "Poland",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-poland.html"
+    },
+    {
+      "country": "Portugal",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-portugal.html"
+    },
+    {
+      "country": "Romania",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-eu.html"
+    },
+    {
+      "country": "Slovakia",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-slovakia.html"
+    },
+    {
+      "country": "Slovenia",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-eu.html"
+    },
+    {
+      "country": "Spain",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-spain.html"
+    },
+    {
+      "country": "Sweden",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-sweden.html"
+    },
+    {
+      "country": "Switzerland",
+      "launch_date": "2026-12-07",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-switzerland.html"
+    },
+    {
+      "country": "Saudi Arabia",
+      "launch_date": "2026-12-10",
+      "region": "Middle East",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-saudi-arabia.html"
+    },
+    {
+      "country": "United Arab Emirates",
+      "launch_date": "2026-12-10",
+      "region": "Middle East",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-uae.html"
+    },
+    {
+      "country": "Qatar",
+      "launch_date": "2026-12-10",
+      "region": "Middle East",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-qatar.html"
+    },
+    {
+      "country": "Kuwait",
+      "launch_date": "2026-12-10",
+      "region": "Middle East",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-kuwait.html"
+    },
+    {
+      "country": "Bahrain",
+      "launch_date": "2026-12-10",
+      "region": "Middle East",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-bahrain.html"
+    },
+    {
+      "country": "Oman",
+      "launch_date": "2026-12-10",
+      "region": "Middle East",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-oman.html"
+    },
+    {
+      "country": "Norway",
+      "launch_date": "2026-12-10",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/how-to-use-muse-in-norway.html",
+      "note": "Launched three days after the EU launch because Norway is in the EEA, not the EU."
+    },
+    {
+      "country": "Iceland",
+      "launch_date": "2026-12-10",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-gulf-norway-iceland-liechtenstein.html"
+    },
+    {
+      "country": "Liechtenstein",
+      "launch_date": "2026-12-10",
+      "region": "Europe",
+      "guide_url": "https://builtwithmuse.com/blog/muse-launches-in-gulf-norway-iceland-liechtenstein.html"
+    }
+  ]
+}
